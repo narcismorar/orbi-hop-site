@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orbi Hop – Confidențialitate</title>
+<style>
+/* VOICE: plain, formal, trustworthy
+   IDEA: a well-set legal memo
+   PICTURE: none; the text is the page
+   COLOUR and TYPE: black on white, one teal accent from the game; system sans
+   LAYOUT: one calm column, language switch at top */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1416);--ink:light-dark(#15191b,#e8eef0);--mut:light-dark(#55605f,#9fb0b3);--acc:light-dark(#0f6d6a,#5fd1c8);--line:light-dark(#e3e8e8,#25302f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:clamp(24px,5vw,56px) 20px 64px}
+.top{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:28px}
+.brand{font-weight:700;color:var(--acc)}
+.sw{display:flex;gap:6px}
+.sw a{display:inline-block;min-height:44px;line-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none;font-weight:600}
+.sw a[aria-current]{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+h1{font-size:36px;line-height:1.1;margin:0 0 6px;text-wrap:balance}
+.date{color:var(--mut);margin:0 0 28px}
+h2{font-size:21px;margin:32px 0 8px}
+p,li{max-width:68ch}
+ul{padding-left:22px}
+a{color:var(--acc)}
+.lang[hidden]{display:none}
+.note{border-left:3px solid var(--acc);padding:6px 14px;margin:20px 0;color:var(--ink)}
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <span class="brand">Orbi Hop</span>
+    <nav class="sw"><a href="#ro" id="bro">Română</a><a href="#en" id="ben">English</a></nav>
+  </div>
+
+  <section class="lang" id="ro-s" lang="ro">
+    <h1>Politica de confidențialitate</h1>
+    <p class="date">Ultima actualizare: 27 noiembrie 2026</p>
+    <p>Această politică explică ce date sunt folosite atunci când joci <strong>Orbi Hop</strong>, un joc pentru Android dezvoltat de Narcis Morar („noi”).</p>
+    <p class="note">Pe scurt: noi nu colectăm, nu stocăm pe servere proprii și nu vindem date personale. Jocul folosește servicii Google pentru reclame (AdMob) și clasament (Google Play Games), care prelucrează date conform politicilor Google.</p>
+
+    <h2>1. Date salvate pe telefonul tău</h2>
+    <p>Progresul din joc (recordul, stelele adunate, skinurile deblocate, limba aleasă și setarea sunetului) se salvează pe dispozitivul tău și, dacă ești conectat la Google Play Games, în contul tău Google (vezi secțiunea 3). Aceste date nu ne sunt trimise nouă. Copia de pe telefon se șterge dacă dezinstalezi jocul sau îi ștergi datele.</p>
+
+    <h2>2. Reclame – Google AdMob</h2>
+    <p>Jocul afișează reclame prin Google AdMob. Pentru a afișa și măsura reclamele, Google poate colecta:</p>
+    <ul>
+      <li>identificatorul de publicitate al dispozitivului (Android Advertising ID);</li>
+      <li>informații despre dispozitiv și aplicație (model, versiune Android, limbă, adresă IP, locație aproximativă);</li>
+      <li>interacțiuni cu reclamele (afișări, clicuri).</li>
+    </ul>
+    <p>În Spațiul Economic European, Regatul Unit și Elveția îți cerem consimțământul printr-un formular Google înainte de a afișa reclame personalizate. Poți schimba oricând alegerea din meniul jocului, la „Setări de confidențialitate”. Poți reseta sau dezactiva identificatorul de publicitate din setările Android (Google → Reclame).</p>
+    <p>Detalii: <a href="https://policies.google.com/technologies/partner-sites">Cum folosește Google datele de pe site-urile și aplicațiile partenerilor</a> și <a href="https://policies.google.com/privacy">Politica de confidențialitate Google</a>.</p>
+
+    <h2>3. Clasament – Google Play Games</h2>
+    <p>Dacă folosești Google Play Games, scorul tău este trimis la clasamentul jocului. Alți jucători pot vedea numele tău de jucător Play Games, avatarul și scorul. Aceste date sunt gestionate de Google conform <a href="https://policies.google.com/privacy">Politicii de confidențialitate Google</a>. Poți controla vizibilitatea profilului din aplicația sau setările Google Play Games.</p>
+    <p>Dacă ești conectat la Google Play Games, progresul din joc (stele, skinuri, recorduri, setările jocului) este salvat în contul tău Google prin serviciul „Jocuri salvate” (Saved Games), ca să nu-l pierzi când schimbi telefonul. Noi nu avem acces la aceste date pe servere proprii; le poți șterge din setările Google Play Games.</p>
+    <p>Împreună cu scorul, jocul trimite la clasament un rezumat al profilului tău de joc: numărul de skinuri, skinul purtat, nivelul maxim, recordul, numărul de runde, seria maximă, liga și titlul ales. Acest rezumat poate fi văzut de alți jucători în clasament, alături de numele tău de jucător Play Games. Nu conține date personale.</p>
+    <p>Notificările jocului (cadou gata, provocarea zilei, seria de zile) sunt programate local, pe telefonul tău; nu trimitem date nicăieri pentru ele. Le poți opri oricând din Setări în joc sau din setările telefonului.</p>
+    <p>Pentru a îmbunătăți jocul, folosim Google Firebase Analytics, care colectează statistici anonime de utilizare (de exemplu: câte runde se joacă, la ce nivel se ajunge, ce funcții sunt folosite) și un identificator al instalării aplicației. Nu colectăm nume, e-mail sau alte date de contact. Poți opri statisticile oricând din Setări → Statistici anonime.</p>
+
+    <h2>4. Copii</h2>
+    <p>Orbi Hop nu se adresează copiilor sub 13 ani și nu colectăm cu bună știință date de la aceștia.</p>
+
+    <h2>5. Drepturile tale</h2>
+    <p>Deoarece nu păstrăm date personale pe serverele noastre, nu avem date de exportat sau de șters. Pentru datele prelucrate de Google, folosește instrumentele din contul tău Google (myaccount.google.com). Ne poți scrie oricând cu întrebări.</p>
+
+    <h2>6. Modificări</h2>
+    <p>Putem actualiza această politică. Data ultimei actualizări apare la începutul paginii.</p>
+
+    <h2>7. Contact</h2>
+    <p>Narcis Morar · <a href="mailto:narcismorar@gmail.com">narcismorar@gmail.com</a></p>
+  </section>
+
+  <section class="lang" id="en-s" lang="en" hidden>
+    <h1>Privacy Policy</h1>
+    <p class="date">Last updated: 27 November 2026</p>
+    <p>This policy explains what data is used when you play <strong>Orbi Hop</strong>, an Android game developed by Narcis Morar ("we").</p>
+    <p class="note">In short: we do not collect, store on our own servers, or sell personal data. The game uses Google services for ads (AdMob) and leaderboards (Google Play Games), which process data under Google's policies.</p>
+
+    <h2>1. Data saved on your phone</h2>
+    <p>Your game progress (best score, collected stars, unlocked skins, chosen language and sound setting) is saved on your device and, if you are signed in to Google Play Games, in your Google account (see section 3). It is never sent to us. The copy on your phone is deleted if you uninstall the game or clear its data.</p>
+
+    <h2>2. Ads – Google AdMob</h2>
+    <p>The game shows ads through Google AdMob. To show and measure ads, Google may collect:</p>
+    <ul>
+      <li>your device's advertising identifier (Android Advertising ID);</li>
+      <li>device and app information (model, Android version, language, IP address, approximate location);</li>
+      <li>ad interactions (impressions, clicks).</li>
+    </ul>
+    <p>In the European Economic Area, the United Kingdom and Switzerland we ask for your consent through a Google form before showing personalised ads. You can change your choice at any time from the game menu under "Privacy settings". You can reset or turn off the advertising ID in Android settings (Google → Ads).</p>
+    <p>Details: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+    <h2>3. Leaderboard – Google Play Games</h2>
+    <p>If you use Google Play Games, your score is sent to the game's leaderboard. Other players can see your Play Games player name, avatar and score. This data is handled by Google under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. You can control your profile visibility in the Google Play Games app or settings.</p>
+    <p>If you are signed in to Google Play Games, your game progress (stars, skins, records, game settings) is saved to your Google account through the Saved Games service, so you don't lose it when you change phones. We have no access to this data on our own servers; you can delete it from the Google Play Games settings.</p>
+    <p>Together with your score, the game sends a summary of your game profile to the leaderboard: number of skins, equipped skin, max level, best score, rounds played, best streak, league and chosen title. Other players can see this summary in the leaderboard, next to your Play Games player name. It contains no personal data.</p>
+    <p>Game notifications (gift ready, daily challenge, streak) are scheduled locally on your phone; we don't send any data anywhere for them. You can turn them off at any time in the game's Settings or in your phone settings.</p>
+    <p>To improve the game we use Google Firebase Analytics, which collects anonymous usage statistics (for example: rounds played, levels reached, features used) and an app-instance identifier. We do not collect names, e-mail or other contact details. You can turn statistics off at any time in Settings → Anonymous statistics.</p>
+
+    <h2>4. Children</h2>
+    <p>Orbi Hop is not directed at children under 13 and we do not knowingly collect data from them.</p>
+
+    <h2>5. Your rights</h2>
+    <p>Because we do not keep personal data on our servers, we have no data to export or delete. For data processed by Google, use the tools in your Google Account (myaccount.google.com). You can contact us with any question.</p>
+
+    <h2>6. Changes</h2>
+    <p>We may update this policy. The date of the latest update is shown at the top of the page.</p>
+
+    <h2>7. Contact</h2>
+    <p>Narcis Morar · <a href="mailto:narcismorar@gmail.com">narcismorar@gmail.com</a></p>
+  </section>
+</main>
+<script>
+{
+  const show=()=>{const en=location.hash==='#en';
+    document.getElementById('ro-s').hidden=en;document.getElementById('en-s').hidden=!en;
+    document.documentElement.lang=en?'en':'ro';
+    document.getElementById('bro').toggleAttribute('aria-current',!en);document.getElementById('ben').toggleAttribute('aria-current',en)};
+  addEventListener('hashchange',show);show();
+}
+</script>
+</body>
+</html>
